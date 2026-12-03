@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Wanderlust Explorer — Interactive React &amp; Next.js App
+
+Discover curated travel experiences around the world — from street-food tours in Bangkok to sailing trips in the Adriatic. Built with Next.js, TypeScript, and Tailwind CSS.
+
+## Design References
+
+Before building, I studied several real-world discovery interfaces to guide the card grid, search, and filter UX:
+
+1. **Airbnb** ([airbnb.com](https://www.airbnb.com)) — Clean card-based layout with image-led previews, clear pricing, and a heart icon for wishlisting. Inspired the card grid density and the sticky top navbar.
+
+2. **GetYourGuide** ([getyourguide.com](https://www.getyourguide.com)) — Experience/tour marketplace with top-filter bar (category + destination dropdowns) and URL-driven search. Inspired the filter bar layout and the `/experiences?search=...&category=...` URL pattern.
+
+3. **Booking.com** ([booking.com](https://www.booking.com)) — Robust search-and-filter sidebar with "no results found" messaging and pre-fill of query parameters on load. Inspired the responsive grid and empty-state handling.
+
+## Pages
+
+| Route | Description |
+|---|---|
+| `/` | Home — hero section with call-to-action |
+| `/experiences` | Explorer — full grid of 100 experience cards with search and filters |
+| `/experiences/[id]` | Detail — full information for one experience |
+| `/favorites` | Favorites — list of saved experiences |
+| `/profile` | Profile — mock user profile with favorites count |
+
+## Tech Stack
+
+- **Next.js 16** — App Router, Partial Prerendering
+- **TypeScript** — Interface-driven types
+- **Tailwind CSS 4** — Utility-first styling, responsive design
+- **React Context** — Favorites state managed via `FavoritesProvider`
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
